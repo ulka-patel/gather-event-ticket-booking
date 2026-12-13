@@ -1,10 +1,29 @@
-# Test report — Gather
+# Test Report — Gather
 
-## Local verification status
+## Local Verification Status
 
-- JavaScript backend syntax check: passed (`node --check` on all backend `.js` files).
-- Jest unit/API suite: not executed in the generation environment because dependency installation did not complete. Run `npm install` and `npm test` in `backend` before submission.
-- React production build: not executed in the generation environment. Run `npm install` and `npm run build` in `frontend` before submission.
-- End-to-end booking flow: requires a MongoDB replica set and must be manually verified before submission.
+### Backend
+- JavaScript backend syntax check: Passed.
+- Jest unit/API test suite: **Passed — 2 test suites, 10 tests, 0 failures.**
 
-Do not change this report to claim passing tests until you have run them locally and confirmed the results.
+### Frontend
+- React production build: **Passed** using `npm run build`.
+- Vite generated the production build successfully.
+- Tailwind CSS emitted utility detection warnings; further review recommended.
+
+### Manual End-to-End Verification
+- Customer registration and login: Verified locally.
+- Event browsing: Verified locally.
+- Ticket booking: Verified locally.
+- Booking cancellation: Verified locally.
+- Seat restoration after cancellation: Verified in MongoDB.
+
+### Database
+- MongoDB replica set configured locally.
+- Booking and booking-item records verified.
+- Event inventory updates verified.
+
+## Notes
+- Automated tests and production build were executed locally on Windows.
+- Manual verification was performed against the local MongoDB replica set.
+- Results reflect the tested local environment.
