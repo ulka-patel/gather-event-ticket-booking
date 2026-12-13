@@ -1,0 +1,3 @@
+import 'dotenv/config'; import mongoose from 'mongoose'; import app from './app.js'; import Role from './models/Role.js';
+const port = process.env.PORT || 5000;
+try { await mongoose.connect(process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/gather'); await Role.updateOne({name:'customer'},{$setOnInsert:{name:'customer',permissions:['events:read','bookings:manage']}},{upsert:true}); await Role.updateOne({name:'admin'},{$setOnInsert:{name:'admin',permissions:['*']}},{upsert:true}); app.listen(port,()=>console.log(`Gather API running on ${port}`)); } catch(error) { console.error('Unable to start API:',error.message); process.exit(1); }

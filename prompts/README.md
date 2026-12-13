@@ -1,0 +1,1 @@
+Place the complete, unedited export of every AI conversation used for this assessment in this folder. The assessment requires original exports, not summaries. Redact credentials and personal information only where permitted. This README is not a substitute for the actual chat exports.
